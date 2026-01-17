@@ -1,0 +1,26 @@
+h1{
+    color: black;
+    text-shadow: 3px 2px whitesmoke, 5px 5px wheat;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: x-large; 
+}
+.animated-button{
+    background: bisque;
+    border: 3px dashed;              
+    color: black;              
+    padding: 30px 30px;
+    text-align: center;        
+    text-decoration: none;     
+    display: inline-flex;   
+    font-size:large;           
+    margin: 20px 80px;        
+    cursor: pointer;         
+    border-radius: 8px;
+    transition-duration: 1.4s; /* How long the animation takes */
+    transition-property: background-color, transform; /* Which properties to animate */
+    transition-timing-function: ease;/* Makes the transition smooth */
+}
+.animated-button:hover {
+    background-color: lightblue; /* New background color on hover */
+    transform: scale(2.05);    /* Makes the button slightly larger on hover */
+}
